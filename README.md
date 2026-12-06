@@ -1,3 +1,4 @@
+Hi, I'm Ashok Vennapusa 👋 
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=200&section=header&text=Ashok%20Vennapusa&fontSize=60&fontColor=FFFFFF&fontAlignY=40&desc=Computer%20Science%20Student%20%7C%20Full-Stack%20Developer&descSize=20&descAlignY=65&descColor=E2E8F0" alt="Ashok Vennapusa banner" />
 </p>

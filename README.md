@@ -133,13 +133,3 @@ I'm **Ashok Vennapusa**, a Computer Science undergraduate focused on **Full-Stac
 </p>
 ---
 
-## 👾 Contribution Pac-Man
-
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/ashokreddy92/ashokreddy92/output/pacman-contribution-graph.svg"
-    alt="GitHub Contribution Pac-Man"
-    width="100%"
-  />
-</p>
----

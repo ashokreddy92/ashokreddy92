@@ -131,5 +131,33 @@ I'm **Ashok Vennapusa**, a Computer Science undergraduate focused on **Full-Stac
   </a>
   &nbsp;
 </p>
+
+## 🔥 GitHub Contribution Streak
+<p align="center">
+  <a href="https://github.com/ashokreddy92">
+    <img
+      src="https://streak-stats.demolab.com?user=ashokreddy92&background=000000&hide_border=true&ring=F5F5F5&fire=F5F5F5&currStreakNum=F5F5F5&currStreakLabel=F5F5F5&sideNums=F5F5F5&sideLabels=C7CBD1&dates=9A9A9A&border_radius=10"
+      alt="GitHub Contribution Streak"
+      width="495"
+    />
+  </a>
+</p>
+
 ---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ashok-vennapusa-b15481357">
+    <img src="https://img.shields.io/badge/LinkedIn-Ashok%20Vennapusa-E5E7EB?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080808" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/_ashok_reddy_/">
+    <img src="https://img.shields.io/badge/Instagram-Follow-D6D9DC?style=for-the-badge&logo=instagram&logoColor=white&labelColor=080808" alt="Instagram"/>
+  </a>
+  &nbsp;
+  <a href="mailto:vennapusaashok8@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-vennapusaashok8-D6D9DC?style=for-the-badge&logo=gmail&logoColor=white&labelColor=080808" alt="Gmail"/>
+  </a>
+</p>
 

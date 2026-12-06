@@ -64,3 +64,82 @@ I'm **Ashok Vennapusa**, a Computer Science undergraduate focused on **Full-Stac
 </p>
 
 ---
+## 🚀 Featured Projects
+
+### 🎙️ Voice Assistant — AI-Powered Voice Assistant Application
+
+**React.js • JavaScript • Node.js • Express.js • REST APIs • Speech Recognition • Text-to-Speech**
+
+- Developed a full-stack voice assistant application for interactive voice-based communication.
+- Designed a responsive and user-friendly interface.
+- Integrated frontend and backend communication using **REST APIs**.
+- Implemented voice-based interaction and response generation.
+- Built a modular application architecture for scalability and maintainability.
+- Focused on improving user experience through hands-free interaction.
+
+<p>
+  <a href="https://github.com/ashokreddy92/voiceassistant">
+    <img src="https://img.shields.io/badge/View%20Repository-F5F5F5?style=for-the-badge&logo=github&logoColor=white&labelColor=080808" alt="Voice Assistant Repository"/>
+  </a>
+</p>
+
+### 🛕 DarshanEase — Online Temple Darshan & Ticket Booking System
+
+**React.js • Node.js • Express.js • MongoDB • Redis • RabbitMQ • Socket.io • JWT**
+
+- Developed a full-stack temple management and online darshan booking platform.
+- Integrated a searchable directory of **99+ Indian temples**.
+- Implemented real-time slot booking and **QR-based ticket verification**.
+- Created **4 role-based dashboards** for Devotees, Organizers, Temple Staff and Admins.
+- Implemented JWT authentication and role-based authorization.
+- Integrated **Redis** caching and **RabbitMQ** for asynchronous task processing.
+- Implemented online payments, donations and multilingual support.
+
+<p>
+  <a href="https://github.com/ashokreddy92/DARSHAN">
+    <img src="https://img.shields.io/badge/View%20Repository-D6D9DC?style=for-the-badge&logo=github&logoColor=white&labelColor=080808" alt="DarshanEase Repository"/>
+  </a>
+</p>
+
+---
+## 🏆 Achievements
+
+<p align="center">
+  <a href="https://leetcode.com/u/_ashok_reddy_/">
+    <img src="https://img.shields.io/badge/LeetCode-200%2B%20Problems%20Solved-F5F5F5?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=080808" alt="LeetCode"/>
+  </a>
+  &nbsp;
+  <img src="https://img.shields.io/badge/CodeChef-500%2B%20Problems%20Solved-C7CBD1?style=for-the-badge&logo=codechef&logoColor=white&labelColor=080808" alt="CodeChef"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/GeeksforGeeks-200%2B%20Problems%20Solved-E5E7EB?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=080808" alt="GeeksforGeeks"/>
+</p>
+
+---
+## 🧩 Coding Profiles
+
+<p align="center">
+  <a href="https://leetcode.com/u/_ashok_reddy_/">
+    <img src="https://img.shields.io/badge/LEETCODE-__ASHOK__REDDY__-F5F5F5?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=080808" alt="LeetCode"/>
+  </a>
+  &nbsp;
+  <a href="https://www.codechef.com/users/ashok_42">
+    <img src="https://img.shields.io/badge/CODECHEF-ASHOK__42-C7CBD1?style=for-the-badge&logo=codechef&logoColor=white&labelColor=080808" alt="CodeChef"/>
+  </a>
+  &nbsp;
+  <a href="https://www.geeksforgeeks.org/profile/vennapus0q26">
+    <img src="https://img.shields.io/badge/GEEKSFORGEEKS-VENNAPUS0Q26-D6D9DC?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=080808" alt="GeeksforGeeks"/>
+  </a>
+  &nbsp;
+</p>
+---
+
+## 👾 Contribution Pac-Man
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/ashokreddy92/ashokreddy92/output/pacman-contribution-graph.svg"
+    alt="GitHub Contribution Pac-Man"
+    width="100%"
+  />
+</p>
+---

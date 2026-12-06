@@ -158,6 +158,20 @@ I'm **Ashok Vennapusa**, a Computer Science undergraduate focused on **Full-Stac
 
 ---
 
+## 🎓 Education
+
+<div align="center">
+
+| 🏛️ Institution | 📚 Degree / Qualification | 📅 Period | 🏆 Score |
+|:---:|:---:|:---:|:---:|
+| Aditya College of Engineering and Technology, Surampalem | B.Tech — Computer Science & Engineering | 2023 – Present | **CGPA 8.37 / 10** |
+| Sri Raja Rajeswari Junior College, Pulipadu | Intermediate — MPC | 2021 – 2023 | **97.40% (974/1000)** |
+| Z.P. High School, Vemula | Secondary School Certificate (SSC) | 2020 – 2021 | **93.83% (563/600)** |
+
+</div>
+
+---
+
 ## 🤝 Connect With Me
 
 <p align="center">

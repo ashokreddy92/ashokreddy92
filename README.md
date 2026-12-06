@@ -22,8 +22,7 @@
   &nbsp;
   <img src="https://komarev.com/ghpvc/?username=ashokreddy92&color=F5F5F5&style=for-the-badge&label=Profile+Views&abbreviated=true" alt="Profile Views"/>
 </p>
---
-## 👨‍💻 About Me
+
 
 I'm **Ashok Vennapusa**, a Computer Science undergraduate focused on **Full-Stack Development and Backend Engineering**.
 
@@ -34,7 +33,7 @@ I'm **Ashok Vennapusa**, a Computer Science undergraduate focused on **Full-Stac
 - ⚙️ Exploring Full-Stack Development, REST APIs & database integration
 - 🚀 Seeking Full-Stack Developer and Software Engineering opportunities
 
---
+
 
 ## 🛠️ Tech Stack & Tools
 

@@ -126,6 +126,7 @@ I'm **Ashok Vennapusa**, a Computer Science undergraduate focused on **Full-Stac
 
 ---
 
+
 ## 🧩 Coding Profiles
 
 <p align="center">
@@ -139,6 +140,15 @@ I'm **Ashok Vennapusa**, a Computer Science undergraduate focused on **Full-Stac
   &nbsp;
   <a href="https://www.geeksforgeeks.org/profile/vennapus0q26">
     <img src="https://img.shields.io/badge/GEEKSFORGEEKS-VENNAPUS0Q26-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=0F172A" alt="GeeksforGeeks"/>
+  </a>
+</p>
+
+---
+## 🌐 Portfolio
+
+<p align="center">
+  <a href="https://ashokreddy92.github.io/Portfolio/">
+    <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-Ashok%20Vennapusa-FFA116?style=for-the-badge&logo=github&logoColor=white&labelColor=101828" alt="Portfolio"/>
   </a>
 </p>
 
